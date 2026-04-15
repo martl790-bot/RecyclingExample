@@ -1,0 +1,44 @@
+body {
+    background-color: paperwhite;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+ul{
+    text-align: right;
+    list-style: square;
+    color: red;
+}
+li{
+    font-weight: bold;
+    list-style-type: none;
+    color: sage;
+}
+
+h2 {
+    color: white;
+    text-align: left;
+    font-size: 23px;
+}
+
+p {
+    font-family: 'Franklin Gothic Medium';
+    color: forestgreen;
+    font-size: 20px;
+    text-align: justify;
+}
+
+h3 {
+    color: white;
+    text-align: center;
+    
+}
+h4{
+    color: sage;
+    text-align: right;
+    font-size: small;
+    font-weight: bold;
+}
